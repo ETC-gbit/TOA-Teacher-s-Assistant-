@@ -1,0 +1,8 @@
+{
+  "name": "Twin One Academy Teacher's Log",
+  "description": "Professional tool for Twin One Academy teachers to transform classroom notes into parent-ready communication via WhatsApp or Call.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
