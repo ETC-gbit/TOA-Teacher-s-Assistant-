@@ -1,5 +1,6 @@
 
 import React, { useState, useCallback, useEffect } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import Header from './components/Header';
 import InputSection from './components/InputSection';
 import ResultSection from './components/ResultSection';
@@ -123,7 +124,8 @@ const App: React.FC = () => {
   }
 
   return (
-    <div className="min-h-screen bg-[#FDFDFD] flex flex-col font-sans selection:bg-yellow-200">
+    <>
+      <div className="min-h-screen bg-[#FDFDFD] flex flex-col font-sans selection:bg-yellow-200">
       <Header 
         logo={schoolLogo} 
         onLogoUpload={handleLogoUpload} 
@@ -205,6 +207,8 @@ const App: React.FC = () => {
         </div>
       </footer>
     </div>
+    <Analytics />
+    </>
   );
 };
 
